@@ -10,5 +10,12 @@ private:
     int quantite;
 
 public:
+    ServicesOrder();
+    void setDateCommande(std::string dateCommande);
+    std::string getDateCommande() const;
+    void setQuantite(int quantite);
+    int getQuantite() const;
+    int getId() const;
     double calculTotal();
+
 };

@@ -1,7 +1,7 @@
 #include <iostream>
 #include <string>
 
-class Personnes
+class Personne
 {
 
 private:
@@ -12,6 +12,17 @@ private:
     std::string numTel;
 
 public:
-    virtual ~Personnes();
-    virtual void afficher() : const;
+    Personne();
+    Personne(std::string nom, std::string prenom, std::string email, std::string numTel);
+    virtual ~Personne();
+    virtual void afficher() const;
+    void setNom(std::string nom);
+    std::string getNom() const;
+    void setPrenom(std::string prenom);
+    std::string getPrenom() const;
+    void setEmail(std::string email);
+    std::string getEmail() const;
+    void setNumTel(std::string NumTel);
+    std::string getNumTel() const;
+    int getId() const;
 };

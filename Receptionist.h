@@ -1,12 +1,22 @@
+#ifndef Employee
 #include <iostream>
 #include <string>
+#include "Employee.h"
 
-class Receptionist
+
+class Receptionist : public Employee
 {
 
 private:
     std::string shift;
 
 public:
-    void afficher() : const override;
+    Receptionist();
+    void afficher()const override;
+    void setShift(std::string shift);
+    std::string getShift() const;
+    virtual ~Receptionist();
+
 };
+
+#ifndef
