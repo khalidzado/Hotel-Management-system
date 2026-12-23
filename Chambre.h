@@ -9,5 +9,5 @@ private:
     std::string type;
     bool disponibilite;
     double prixParNuit;
-    Reservations reservations **;
+    Reservation** reservations;
 };

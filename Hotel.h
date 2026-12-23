@@ -9,8 +9,8 @@ class Hotel
 private:
     std::string nom;
     std::string adresse;
-    Employees employees **;
-    Chambres chambres **;
-    Reservations reservations **;
-    Clients clients **;
+    Employee** employees;
+    Chambre** chambres;
+    Reservation** reservations;
+    Client** clients;
 };
