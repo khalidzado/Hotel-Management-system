@@ -13,7 +13,7 @@ class Stay{
 
     public:
     Stay();
-    Stay(std::string dateCheckIn, std::string dateCheckOut, int nbNuits);
+    Stay(int id, const std::string& dateCheckIn, const std::string& dateCheckOut, int nbNuits);
     void setDateCheckIn(std::string dateCheckIn);
     std::string getDateCheckIn() const;
     void setDateCheckOut(std::string dateCheckOut);
@@ -22,6 +22,8 @@ class Stay{
     int getNbNuits() const;
     int getId() const;
     double calclulTotalService() const;
+    virtual ~Stay();
+
 
 };
 

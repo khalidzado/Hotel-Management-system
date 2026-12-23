@@ -13,12 +13,11 @@ private:
 
 public:
     Manager();
-    Manager(std::string departement, int id, std::string& nom, std::string& prenom, std::string& email, std::string& numTel);
+    Manager(int id, const std::string& nom, const std::string& prenom, const std::string& email, const std::string& numTel, double salaire, const std::string& departement);
     void setDepartement(std::string departement);
     std::string getDepartement() const;
     void afficher() const override;
     virtual ~Manager();
-
 };
 
 #endif

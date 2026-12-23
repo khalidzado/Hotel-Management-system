@@ -1,6 +1,5 @@
 #ifndef RESERVATION_H
 #define RESERVATION_H
-
 #include <iostream>
 #include <string>
 
@@ -15,7 +14,7 @@ private:
 
 public:
     Reservation();
-    Reservation(std::string dateDebut, std::string dateFin, std::string status);
+    Reservation(int id, const std::string& dateDebut, const std::string& dateFin, const std::string& status);
     void annuler();
     void setDateDebut(std::string dateDebut);
     std::string getDateDebut() const;
@@ -24,6 +23,8 @@ public:
     void setStatus(std::string status);
     std::string getStatus() const;
     int getId() const;
+    virtual ~Reservation();
+
 };
 
 #endif

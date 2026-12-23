@@ -13,7 +13,7 @@ private:
 
 public:
     Receptionist();
-    Receptionist(std::string shift, int id, std::string& nom, std::string& prenom, std::string& email, std::string& numTel);
+    Receptionist(const std::string& shift, double salaire, int id, const std::string& nom, const std::string& prenom, const std::string& email, const std::string& numTel);
     void afficher()const override;
     void setShift(std::string shift);
     std::string getShift() const;

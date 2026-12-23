@@ -13,6 +13,7 @@ class Paiement {
 
     public:
     Paiement();
+    Paiement(int id, double montant, const std::string& datePaiment, const std::string& methode);
     void setMontant(double montant);
     double getMontant() const;
     void setDatePaiment(std::string datePaiment);
@@ -21,6 +22,8 @@ class Paiement {
     std::string getMethode() const;
     int getId() const;
     void afficher() const;
+    virtual ~Paiement();
+
 };
 
 #endif

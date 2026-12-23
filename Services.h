@@ -16,7 +16,7 @@ class Services{
 
     public:
     Services();
-    Services(std::string nom, std::string description, double prix);
+    Services(int id, const std::string& nom, const std::string& description, double prix, ServicesOrder** serviceOrders);
     void setNom(std::string nom);
     std::string getNom() const;
     void setDescription(std::string description);
@@ -24,6 +24,8 @@ class Services{
     void setPrix(double prix);
     double getPrix() const;
     int getId() const;
+    virtual ~Services();
+
 
 };
 

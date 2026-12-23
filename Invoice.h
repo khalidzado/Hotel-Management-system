@@ -2,6 +2,7 @@
 #define INVOICE_H
 #include <iostream>
 #include <string>
+#include "Paiement.h"
 
 class Invoice
 {
@@ -14,14 +15,16 @@ private:
 
 public:
     Invoice();
+    Invoice( int id, const std::string& dateFacture, double montantTotal, Paiement* paiements);
     void setDateFacture(std::string dateFacture);
-    std::string getDateFacture();
+    std::string getDateFacture() const;
     void setMontantTotal(double montantTotal);
-    double getMontantTotal();
+    double getMontantTotal() const;
     double calculMontantTotalPaye() const;
     double calculRestePaye() const;
     bool estReglee() const;
     int getId() const;
+    virtual ~Invoice();
 };
 
 #endif
