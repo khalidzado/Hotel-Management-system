@@ -1,10 +1,12 @@
+#ifndef PERSONNE_H
+#define PERSONNE_H
 #include <iostream>
 #include <string>
 
 class Personne
 {
 
-private:
+protected:
     int id;
     std::string nom;
     std::string prenom;
@@ -13,7 +15,7 @@ private:
 
 public:
     Personne();
-    Personne(std::string nom, std::string prenom, std::string email, std::string numTel);
+    Personne(int id, std::string nom, std::string prenom, std::string email, std::string numTel);
     virtual ~Personne();
     virtual void afficher() const;
     void setNom(std::string nom);
@@ -26,3 +28,5 @@ public:
     std::string getNumTel() const;
     int getId() const;
 };
+
+#endif

@@ -1,3 +1,5 @@
+#ifndef SERVICES_H
+#define SERVICES_H
 #include <iostream>
 #include <string>
 #include "ServicesOrder.h"
@@ -24,3 +26,5 @@ class Services{
     int getId() const;
 
 };
+
+#endif

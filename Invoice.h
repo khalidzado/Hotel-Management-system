@@ -1,3 +1,5 @@
+#ifndef INVOICE_H
+#define INVOICE_H
 #include <iostream>
 #include <string>
 
@@ -20,4 +22,7 @@ public:
     double calculRestePaye() const;
     bool estReglee() const;
     int getId() const;
-}
+};
+
+#endif
+

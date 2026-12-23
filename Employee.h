@@ -1,3 +1,5 @@
+#ifndef EMPLOYEE_H
+#define EMPLOYEE_H
 #include <iostream>
 #include <string>
 #include "Personne.h"
@@ -20,3 +22,5 @@ public:
     void setSalaire(double salaire);
     double getSalaire() const;
 };
+
+#endif

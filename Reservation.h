@@ -1,3 +1,6 @@
+#ifndef RESERVATION_H
+#define RESERVATION_H
+
 #include <iostream>
 #include <string>
 
@@ -22,3 +25,5 @@ public:
     std::string getStatus() const;
     int getId() const;
 };
+
+#endif

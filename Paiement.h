@@ -1,3 +1,5 @@
+#ifndef PAIEMENT_H
+#define PAIEMENT_H
 #include <iostream>
 #include <string>
 
@@ -20,3 +22,5 @@ class Paiement {
     int getId() const;
     void afficher() const;
 };
+
+#endif

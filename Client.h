@@ -1,3 +1,5 @@
+#ifndef CLIENT_H
+#define CLIENT_H
 #include <iostream>
 #include <string>
 #include "Personne.h"
@@ -18,3 +20,5 @@ public:
 
 
 };
+
+#endif

@@ -1,3 +1,5 @@
+#ifndef SERVICEORDER_H
+#define SERVICEORDER_H
 #include <iostream>
 #include <string>
 
@@ -19,3 +21,5 @@ public:
     double calculTotal();
 
 };
+
+#endif

@@ -1,3 +1,5 @@
+#ifndef STAY_H
+#define STAY_H
 #include <iostream>
 #include <string>
 
@@ -22,3 +24,5 @@ class Stay{
     double calclulTotalService() const;
 
 };
+
+#endif
