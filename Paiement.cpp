@@ -2,8 +2,10 @@
 #include <string>
 #include "Paiement.h"
 
-Paiement::Paiement(int id, double montant, const std::string &datePaiment, const std::string &methode) : 
-id(id), montant(montant), datePaiment(datePaiement), methode(methode) {}
+
+Paiement::Paiement(){}
+Paiement::Paiement(int id, double montant, const std::string &datePaiement, const std::string &methode) :
+ id(id), montant(montant), datePaiement(datePaiement), methode(methode) {}
 
 void Paiement::setMontant(double montant)
 {
@@ -15,18 +17,20 @@ double Paiement::getMontant() const
     return montant;
 }
 
-void Paiement::setDatePaiment(std::string datePaiment)
+void Paiement::setDatePaiement(std::string datePaiement)
 {
-    this->datePaiment = datePaiment;
+    this->datePaiement = datePaiement;
 }
 
-std::string Paiement::getDatePaiment() const
+std::string Paiement::getDatePaiement() const
 {
-    return datePaiment;
+    return datePaiement;
 }
 
-void Paiement::setMethode(std::string methode){
-    this -> methode = methode}
+void Paiement::setMethode(std::string methode)
+{
+    this->methode = methode;
+}
 
 std::string Paiement::getMethode() const
 {
@@ -40,10 +44,10 @@ int Paiement::getId() const
 
 void Paiement::afficher() const
 {
-    std::cout << "Date: " << datePaiment << std::end;
-    std::cout << "Paiment id: " << id << std::end;
-    std::cout << "Montant: " << montant << std::end;
-    std::cout << "metode: " << methode << std::end;
+    std::cout << "Date: " << datePaiement << std::endl;
+    std::cout << "Paiement id: " << id << std::endl;
+    std::cout << "Montant: " << montant << std::endl;
+    std::cout << "metode: " << methode << std::endl;
 }
 
 Paiement::~Paiement() {}

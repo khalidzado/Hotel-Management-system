@@ -8,16 +8,16 @@ class Paiement {
     private:
     int id;
     double montant;
-    std::string datePaiment;
+    std::string datePaiement;
     std::string methode;
 
     public:
     Paiement();
-    Paiement(int id, double montant, const std::string& datePaiment, const std::string& methode);
+    Paiement(int id, double montant, const std::string& datePaiement, const std::string& methode);
     void setMontant(double montant);
     double getMontant() const;
-    void setDatePaiment(std::string datePaiment);
-    std::string getDatePaiment() const;
+    void setDatePaiement(std::string datePaiement);
+    std::string getDatePaiement() const;
     void setMethode(std::string methode);
     std::string getMethode() const;
     int getId() const;

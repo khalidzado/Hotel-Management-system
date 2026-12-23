@@ -1,8 +1,10 @@
 #include <iostream>
 #include <string>
-#include "personne.h"
+#include "Personne.h"
 
-Personnne::Personne(int id, const std::string &nom, const std::string &prenom, const std::string &email, const std::string &numTel) : 
+
+Personne::Personne(){}
+Personne::Personne(int id, const std::string &nom, const std::string &prenom, const std::string &email, const std::string &numTel) : 
 id(id), nom(nom), prenom(prenom), email(email), numTel(numTel) {}
 
 Personne::~Personne() {}

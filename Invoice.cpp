@@ -1,6 +1,8 @@
+#include <iostream>
+#include <string>
 #include "Invoice.h"
 
-Invoice();
+Invoice::Invoice(){}
 Invoice::Invoice(int id, const std::string &dateFacture, double montantTotal, Paiement *paiements) : 
 id(id), dateFacture(dateFacture), montantTotal(montantTotal) {}
 

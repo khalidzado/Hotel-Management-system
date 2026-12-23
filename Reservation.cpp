@@ -2,10 +2,14 @@
 #include <string>
 #include "Reservation.h"
 
+
+Reservation::Reservation(){}
 Reservation::Reservation(int id, const std::string &dateDebut, const std::string &dateFin, const std::string &status) : 
 id(id), dateDebut(dateDebut), dateFin(dateFin), status(status) {}
 
-void annuler();
+void Reservation::annuler(){
+    status="Annulee";
+}
 
 void Reservation::setDateDebut(std::string dateDebut)
 {
@@ -35,4 +39,4 @@ int Reservation::getId() const
 {
     return id;
 }
-~Reservation();
+Reservation::~Reservation(){}

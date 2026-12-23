@@ -2,6 +2,8 @@
 #include <string>
 #include "Services.h"
 
+
+Services::Services(){}
 Services::Services(int id, const std::string &nom, const std::string &description, double prix, ServicesOrder **serviceOrders):
 id(id), nom(nom), description(description), prix(prix){}
 
@@ -40,4 +42,4 @@ int Services::getId() const
     return id;
 }
 
-Services::~Services() {};
+Services::~Services() {}
