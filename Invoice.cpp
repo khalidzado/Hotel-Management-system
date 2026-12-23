@@ -26,9 +26,15 @@ double Invoice::getMontantTotal() const
     return montantTotal;
 }
 
-double Invoice::calculMontantTotalPaye() const;
-double Invoice::calculRestePaye() const;
-bool Invoice::estReglee() const;
+double Invoice::calculMontantTotalPaye() const{
+    return 12;
+}
+double Invoice::calculRestePaye() const{
+    return 12;
+}
+bool Invoice::estReglee() const{
+    return true;
+}
 
 int Invoice::getId() const
 {

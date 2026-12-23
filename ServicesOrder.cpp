@@ -30,6 +30,8 @@ int ServicesOrder::getId() const
 {
     return id;
 }
-double ServicesOrder::calculTotal() {}
+double ServicesOrder::calculTotal() {
+    return 12;
+}
 
 ServicesOrder::~ServicesOrder() {}

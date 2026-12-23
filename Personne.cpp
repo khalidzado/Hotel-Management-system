@@ -11,11 +11,11 @@ Personne::~Personne() {}
 
 void Personne::afficher() const
 {
-    std::cout << "Personne" << id << std::endl;
-    std::cout << "Nom:" << nom << "Prenom" << prenom << std::endl;
+    std::cout << "Personne: " << id << std::endl;
+    std::cout << "Nom: " << nom << "Prenom: " << prenom << std::endl;
     std::cout << "Informations:" << std::endl;
-    std::cout << "Email:" << email << std::endl;
-    std::cout << "Num Telephone:" << numTel << std::endl;
+    std::cout << "Email: " << email << std::endl;
+    std::cout << "Num Telephone: " << numTel << std::endl;
 }
 
 void Personne::setNom(std::string nom)

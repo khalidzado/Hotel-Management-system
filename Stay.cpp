@@ -34,5 +34,7 @@ int Stay::getId() const{
     return id;
 }
 
-double Stay::calclulTotalService() const;
+double Stay::calclulTotalService() const {
+    return 12;
+}
  Stay::~Stay(){}

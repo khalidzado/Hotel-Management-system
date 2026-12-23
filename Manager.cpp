@@ -17,5 +17,14 @@ std::string Manager::getDepartement() const
     return departement;
 }
 
-void Manager::afficher() const {}
+void Manager::afficher() const {
+    Employee::afficher();
+    std::cout << "Departement: " << departement << std::endl;
+
+  
+
+  
+
+}
+
 Manager::~Manager() {}

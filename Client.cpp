@@ -4,9 +4,13 @@
 
 Client::Client(){}
 Client::Client(int cin, int id, const std::string &nom, const std::string &prenom, const std::string &email, const std::string &numTel,
-               Reservation **reservations) : cin(cin), Personne(id, nom, prenom, email, numTel) {}
+               Reservation **reservations) : Personne(id, nom, prenom, email, numTel), cin(cin) {}
 
-void Client::afficher() const {}
+void Client::afficher() const {
+    std::cout<<"---Client : "<<id <<" ---"<<std::endl;
+    Personne::afficher();
+    std::cout << "Cin:" << cin << std::endl;
+}
 
 void Client::setCin(int cin)
 {

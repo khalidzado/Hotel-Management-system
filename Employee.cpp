@@ -10,6 +10,9 @@ Employee::Employee(int id, const std::string &nom, const std::string &prenom, co
 Employee::~Employee() {}
 void Employee::afficher() const
 {
+    std::cout<<"--- "<<poste<< ": "<<id <<" ---"<<std::endl;
+    Personne::afficher();
+    std::cout << "Salaire:" << salaire << std::endl;
 }
 
 void Employee::setPoste(std::string poste)
